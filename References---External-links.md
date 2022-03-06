@@ -17,7 +17,7 @@ https://www.twingalaxies.com/showthread.php/166741-M-A-M-E-Namco-Classics-Collec
 
 https://www.youtube.com/watch?v=3s5agXJIO2c&ab_channel=Astrotech1054
 
-https://www.youtube.com/watch?v=BzFR   KLF8eHk&ab_channel=Jaypin88
+https://www.youtube.com/watch?v=BzFRKLF8eHk&ab_channel=Jaypin88
 
 https://www.youtube.com/watch?v=6-ir6xUTKW0&ab_channel=ToaTahu003
 
